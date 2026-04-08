@@ -1,0 +1,31 @@
+name: Dependency Review
+
+on:
+  pull_request:
+    paths:
+      - '**/package.json'
+      - '**/pyproject.toml'
+      - '**/requirements.txt'
+      - '**/poetry.lock'
+      - '**/pnpm-lock.yaml'
+
+permissions:
+  contents: read
+
+jobs:
+  dependency-review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Python Dependency Review
+        uses: pypa/gh-action-pip-audit@v1.1.0
+        with:
+          requirements-files: |
+            apps/agent/requirements.txt
+
+      - name: Node Dependency Review
+        uses: npm/audit-action@v2
+        with:
+          audit_level: moderate
