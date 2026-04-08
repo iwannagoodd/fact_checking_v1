@@ -1,0 +1,24 @@
+[Issue Config]
+description = Project config for GitHub issues
+labels = [
+  { name = "bug", color = "d73a4a", description = "Something isn't working" },
+  { name = "enhancement", color = "a2eeef", description = "New feature or request" },
+  { name = "documentation", color = "0075ca", description = "Improvements to documentation" },
+  { name = "help wanted", color = "008672", description = "Extra attention is needed" },
+  { name = "good first issue", color = "7057ff", description = "Good for newcomers" },
+  { name = "security", color = "e99695", description = "Security vulnerability" },
+  { name = "needs-triage", color = "f9d0c4", description = "Needs investigation" },
+  { name = "in progress", color = "0e8a16", description = "Currently being worked on" },
+  { name = "blocked", color = "d93f0b", description = "Blocked by other issues" },
+  { name = "duplicate", color = "cfd3d7", description = "This issue already exists" },
+  { name = "wontfix", color = "ffffff", description = "This will not be worked on" },
+  { name = "question", color = "d876e3", description = "Further information is needed" },
+]
+
+[issue_templates]
+# From .github/ISSUE_TEMPLATE/
+bug_report = "bug"
+feature_request = "enhancement"
+docs = "documentation"
+security = "security"
+general = "needs-triage"

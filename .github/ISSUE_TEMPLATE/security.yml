@@ -1,0 +1,61 @@
+name: 🔒 Security Issue
+description: Report a security vulnerability (private issue)
+title: "[SECURITY] "
+labels: ["security"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Important:** If this is a critical security issue, please email bharathxxd@gmail.com directly instead of opening a public issue.
+
+        See our [Security Policy](./SECURITY.md) for more details.
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: How severe is this vulnerability?
+      options:
+        - Critical (RCE, Auth Bypass, Data Breach)
+        - High (Significant impact)
+        - Medium (Limited impact)
+        - Low (Minimal impact)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Vulnerability Description
+      description: Please describe the vulnerability in detail
+    validations:
+      required: true
+  - type: textarea
+    id: affected
+    attributes:
+      label: Affected Components
+      description: Which parts of the system are affected?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction Steps (if applicable)
+      description: How can this vulnerability be reproduced?
+      render: bash
+    validations:
+      required: false
+  - type: textarea
+    id: mitigation
+    attributes:
+      label: Suggested Mitigation
+      description: Do you have suggestions for fixing this issue?
+    validations:
+      required: false
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Responsible Disclosure
+      description: I agree to follow responsible disclosure practices
+      options:
+        - label: I will not disclose this issue publicly until a fix is released
+          required: true

@@ -1,0 +1,38 @@
+# Blank issue template (fallback when no template matches)
+
+## Description
+
+<!-- Please describe your issue in detail -->
+
+## Type of Issue
+
+- [ ] Bug
+- [ ] Feature Request
+- [ ] Documentation
+- [ ] Question
+- [ ] Other (please specify)
+
+## Steps to Reproduce (if applicable)
+
+1.
+2.
+3.
+
+## Expected Behavior
+
+<!-- What should happen? -->
+
+## Actual Behavior
+
+<!-- What actually happens? -->
+
+## Environment (if applicable)
+
+- OS:
+- Python version:
+- Node version:
+- Browser (if applicable):
+
+## Additional Context
+
+<!-- Add any other context, screenshots, or code samples -->

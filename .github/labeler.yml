@@ -1,0 +1,17 @@
+# Add/remove labels based on issue content
+# https://github.com/github/issue-labeler
+
+bug:
+  - '\b(bug|error|crash|issue|problem|fail|broken)\b'
+
+enhancement:
+  - '\b(feature|enhancement|improve|suggestion|request|add)\b'
+
+documentation:
+  - '\b(docs|documentation|readme|comment|typo)\b'
+
+help wanted:
+  - '\b(help|stuck|confused|question)\b'
+
+good first issue:
+  - '\b(beginner|first-time|new contributor)\b'

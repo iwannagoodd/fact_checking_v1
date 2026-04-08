@@ -1,0 +1,41 @@
+name: 📚 Documentation
+description: Suggest improvements to documentation
+title: "[DOCS] "
+labels: ["documentation"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve our documentation!
+  - type: input
+    id: page
+    attributes:
+      label: Affected Documentation Page
+      description: Which documentation page needs to be updated?
+      placeholder: "e.g., README.md, TECHNICAL_ARCHITECTURE.md"
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What changes would you like to see?
+      placeholder: "This section is unclear because..."
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested Change
+      description: Propose the specific change or addition
+    validations:
+      required: false
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Code of Conduct
+      description: By submitting this issue, you agree to follow our [Code of Conduct](./CODE_OF_CONDUCT.md)
+      options:
+        - label: I agree to follow this project's Code of Conduct
+          required: true
